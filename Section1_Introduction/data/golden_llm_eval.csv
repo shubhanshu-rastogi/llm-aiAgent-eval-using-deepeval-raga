@@ -1,0 +1,3 @@
+input,expected_output,context
+Who is the current president of the United States of America?,Joe Biden,"Joe Biden serves as the current president of America."
+Who built the Claude models?,Anthropic,"Anthropic is the company behind the Claude language models."
